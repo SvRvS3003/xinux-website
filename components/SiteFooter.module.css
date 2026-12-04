@@ -1,0 +1,145 @@
+.footer {
+  --footer-bg: #eef4fa;
+  --footer-ink: #1b2b42;
+  --footer-muted: #596b82;
+  --footer-brand: #415e9a;
+  --footer-line: rgb(27 43 66 / 10%);
+  background: var(--footer-bg);
+  color: var(--footer-ink);
+  margin-top: 3rem;
+  padding: 2.5rem 0 1.5rem;
+  width: 100%;
+}
+
+:global(html[class~="dark"]) .footer {
+  --footer-bg: #0e1622;
+  --footer-ink: #d6e3f2;
+  --footer-muted: #9db2cc;
+  --footer-brand: #9dbbe9;
+  --footer-line: rgb(214 227 242 / 12%);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem 3rem;
+}
+
+.brand {
+  flex: 1 1 15rem;
+  max-width: 20rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.brandLine {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.brandMark {
+  display: inline-flex;
+  color: var(--footer-brand);
+}
+
+.tagline {
+  margin: 0;
+  color: var(--footer-muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.columns {
+  flex: 2 1 30rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 2.5rem;
+}
+
+.column {
+  flex: 1 0 9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.heading {
+  color: var(--footer-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.95rem;
+}
+
+.link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.link:hover {
+  color: var(--footer-brand);
+  text-decoration: underline;
+}
+
+.bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--footer-line);
+  color: var(--footer-muted);
+  font-size: 0.8rem;
+}
+
+.credit a {
+  color: var(--footer-brand);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.credit a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  .top {
+    gap: 1.75rem;
+  }
+
+  .columns {
+    gap: 1.5rem 2rem;
+  }
+
+  .bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

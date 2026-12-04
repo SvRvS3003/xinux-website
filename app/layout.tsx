@@ -9,6 +9,7 @@ import Link from "next/link";
 import Logo from "../components/Logo";
 import LogoMark from "../components/LogoMark";
 import LogoBackdrop from "../components/LogoBackdrop";
+import SiteFooter from "../components/SiteFooter";
 import { withBasePath } from "../lib/paths";
 
 const OG_IMAGE_URL = "https://xinux.uz/og-image.jpg";
@@ -66,7 +67,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
           search={<Search placeholder="Qidiruv..." loading='Yuklanmoqda...' emptyResult='Qidiruv natijalari topilmadi.' />}
           feedback={{ content: null }}
           copyPageButton={false}
-          footer={null}
+          footer={<SiteFooter />}
           themeSwitch={{
             dark: 'Qora',
             light: 'Oq',

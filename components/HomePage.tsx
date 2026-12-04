@@ -46,43 +46,6 @@ const builtins = [
   "Secure Boot",
 ];
 
-const footer = [
-  {
-    heading: "Asosiy",
-    links: [
-      ["Bosh sahifa", "/"],
-      ["Qo'llanma", "/learn"],
-      ["Yuklash", "/download"],
-      ["Relizlar", "/releases"],
-    ],
-  },
-  {
-    heading: "Dasturlash",
-    links: [
-      ["Forgejo", "https://git.oss.uzinfocom.uz/xinux"],
-      ["Hydra", "https://hydra.xinux.uz"],
-      ["Ilovalar", "/apps"],
-      ["Foydali dasturlar", "/utils"],
-    ],
-  },
-  {
-    heading: "Ma'lumot",
-    links: [
-      ["Foydali havolalar", "/links"],
-      ["Reliz kalendari", "/releases/calendar"],
-      ["NixOS", "https://nixos.org"],
-    ],
-  },
-  {
-    heading: "Hamjamiyat",
-    links: [
-      ["Telegram guruhi", "https://t.me/xinux"],
-      ["Mahalliylashtirish", "/l10n"],
-      ["Tarjimonlar guruhi", "https://t.me/uzbekl10n"],
-    ],
-  },
-];
-
 function Icon({ d }: { d: string }) {
   return (
     <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -198,50 +161,6 @@ export default function HomePage() {
             Hali NixOS bilan tanish emasmisiz? <Link href="/learn">Qo'llanmadan</Link> boshlang.
           </div>
         </div>
-      </div>
-
-      <div className={styles.footerHolder}>
-        <footer className={styles.container}>
-          <div className={styles.links}>
-            {footer.map((set) => (
-              <div className={styles.linkSet} key={set.heading}>
-                <div className={styles.linkSetHeading}>{set.heading}</div>
-                <ul>
-                  {set.links.map(([label, href]) => (
-                    <li key={href}>
-                      {href.startsWith("/") ? (
-                        <Link href={href}>{label}</Link>
-                      ) : (
-                        <a href={href} target="_blank" rel="noreferrer">
-                          {label}
-                        </a>
-                      )}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-          <div className={styles.bottomBar}>
-            <div>
-              © {new Date().getFullYear()} Xinux hamjamiyati · Powered by Sv
-              <span className={styles.credit} tabIndex={0}>
-                R
-                <span className={styles.creditCard} role="tooltip">
-                  <strong>Saidakbar Abdurashidov</strong>
-                  <a href="https://t.me/SvRvS_3003" target="_blank" rel="noreferrer">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path d="M9.04 15.47 8.7 20.1c.47 0 .68-.2.93-.45l2.23-2.13 4.62 3.38c.85.47 1.45.22 1.68-.78l3.04-14.25c.27-1.24-.45-1.73-1.27-1.42L2.1 11.33c-1.21.47-1.19 1.14-.21 1.45l4.52 1.41 10.5-6.62c.49-.3.94-.14.57.17z" />
-                    </svg>
-                    @SvRvS_3003
-                  </a>
-                </span>
-              </span>
-              vS
-            </div>
-            <a href="https://t.me/xinux" target="_blank" rel="noreferrer">Telegram</a>
-          </div>
-        </footer>
       </div>
     </div>
   );
