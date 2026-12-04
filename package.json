@@ -4,10 +4,10 @@
   "description": "Xinux website, openSUSE-style home page",
   "main": "index.js",
   "scripts": {
-    "dev": "next dev --turbopack",
-    "debug": "NODE_OPTIONS='--inspect' next dev --turbopack",
+    "dev": "node scripts/patch-nextra-copy-page.mjs && next dev --turbopack",
+    "debug": "node scripts/patch-nextra-copy-page.mjs && NODE_OPTIONS='--inspect' next dev --turbopack",
     "start": "next start",
-    "build": "next build && pnpm postbuild",
+    "build": "node scripts/patch-nextra-copy-page.mjs && next build && pnpm postbuild",
     "postbuild": "pagefind --site .next/server/app --output-path public/_pagefind"
   },
   "dependencies": {
